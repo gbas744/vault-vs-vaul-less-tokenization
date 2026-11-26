@@ -1,0 +1,7 @@
+cryptography
+mysql-connector-python
+pandas
+matplotlib
+pyffx
+fpr-ff1
+psutil
